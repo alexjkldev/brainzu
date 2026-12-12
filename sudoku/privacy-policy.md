@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 7, 2026*
+*Last updated: December 12, 2026*
 
 This Privacy Policy explains how personal data is processed when you use the Brainzu Sudoku mobile app ("the App").
 
@@ -13,14 +13,17 @@ Email: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Data Stored on Your Device
 
-The App does not require an account. Your game in progress, your statistics and daily game progress, and your settings (such as the language and theme) are stored only on your device and are never sent to us.
+The App does not require an account. Your game in progress, your statistics and daily game progress, and your settings (such as the language and theme) are stored only on your device and are never sent to us. Crash reports and game events (for example, that a game was started or won) are sent to Firebase, see below.
 
 ## Data Processed by Third-Party Services
 
-The App shows ads. It uses the following services, which process data such as device identifiers (advertising ID, installation ID), IP address, device and OS information, and app or ad interactions:
+The App shows ads and collects crash reports and usage statistics. It uses the following services, which process data such as device identifiers (advertising ID, installation ID), IP address, device and OS information, and app or ad interactions:
 
 - **Unity LevelPlay** (Unity Technologies) — ad mediation: selects which ad network serves each ad and measures ads. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
 - **Google User Messaging Platform** (Google) — shows the consent form and stores your choices. Processes device information, IP address and the choices you make. It does not serve ads in the App. [Google Privacy Policy](https://policies.google.com/privacy)
+- **Firebase (Google)**:
+  - *Crashlytics* — crash and error reports: stack traces, OS version, device model, installation identifier.
+  - *Analytics* — app usage events linked to an app instance identifier.
 - **Unity Ads** — serves ads through Unity LevelPlay mediation. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — serves ads through Unity LevelPlay mediation. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Liftoff Privacy Policy](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapore) — serves ads through Unity LevelPlay mediation. Collects advertising ID, IP address and approximate location derived from it, device information, ad interactions and SDK diagnostics. [Pangle Privacy Policy](https://www.pangleglobal.com/privacy/enduser-en)
@@ -36,6 +39,8 @@ Ad networks act as independent controllers for the data they collect, or, where 
 |---|---|
 | Personalised ads | Your consent (Art. 6(1)(a)) |
 | Non-personalised ads and ad measurement | Your consent or our legitimate interest in funding the free version of the App (Art. 6(1)(a) or (f)), as shown in the consent form |
+| Crash reporting | Our legitimate interest in keeping the App stable and working correctly (Art. 6(1)(f)) |
+| Usage analytics | Our legitimate interest in understanding and improving the App (Art. 6(1)(f)) |
 | Telling you about updates | Our legitimate interest in keeping the App up to date (Art. 6(1)(f)) |
 | Answering your messages | Our legitimate interest in responding to you (Art. 6(1)(f)) |
 
@@ -52,6 +57,8 @@ Some of the services above process data outside the European Economic Area, in p
 ## Retention
 
 - **Data collected by ad networks** — retained according to their own privacy policies.
+- **Crash reports (Crashlytics)** — retained by Google for 90 days.
+- **Analytics data** — retained according to Google's retention settings for Firebase Analytics.
 - **Your messages to us** — kept as long as needed to handle your request, then deleted.
 
 ## Your Rights

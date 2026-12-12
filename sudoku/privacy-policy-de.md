@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-*Zuletzt aktualisiert: 7. Dezember 2026*
+*Zuletzt aktualisiert: 12. Dezember 2026*
 
 Diese Datenschutzerklärung erläutert, wie personenbezogene Daten verarbeitet werden, wenn du die mobile App Brainzu Sudoku („die App“) nutzt.
 
@@ -13,14 +13,17 @@ E-Mail: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Daten auf deinem Gerät
 
-Die App benötigt kein Konto. Dein laufendes Spiel, deine Statistik und dein Fortschritt im täglichen Spiel sowie deine Einstellungen (etwa Sprache und Design) werden nur auf deinem Gerät gespeichert und nie an uns gesendet.
+Die App benötigt kein Konto. Dein laufendes Spiel, deine Statistik und dein Fortschritt im täglichen Spiel sowie deine Einstellungen (etwa Sprache und Design) werden nur auf deinem Gerät gespeichert und nie an uns gesendet. Absturzberichte und Spielereignisse (zum Beispiel, dass ein Spiel gestartet oder gewonnen wurde) werden an Firebase gesendet, siehe unten.
 
 ## Datenverarbeitung durch Drittanbieter
 
-Die App zeigt Werbung. Sie nutzt die folgenden Dienste, die Daten wie Gerätekennungen (Werbe-ID, Installations-ID), IP-Adresse, Geräte- und Betriebssysteminformationen sowie Interaktionen mit der App und mit Werbung verarbeiten:
+Die App zeigt Werbung und erfasst Absturzberichte und Nutzungsstatistiken. Sie nutzt die folgenden Dienste, die Daten wie Gerätekennungen (Werbe-ID, Installations-ID), IP-Adresse, Geräte- und Betriebssysteminformationen sowie Interaktionen mit der App und mit Werbung verarbeiten:
 
 - **Unity LevelPlay** (Unity Technologies) – Werbe-Mediation: wählt aus, welches Werbenetzwerk die jeweilige Anzeige ausliefert, und misst die Werbung. Erhebt Werbe-ID, Geräteinformationen, Interaktionen mit Werbung und SDK-Diagnosedaten. [Datenschutzerklärung von Unity](https://unity.com/legal/privacy-policy)
 - **Google User Messaging Platform** (Google) – zeigt das Einwilligungsformular an und speichert deine Auswahl. Verarbeitet Geräteinformationen, IP-Adresse und deine Auswahl. Liefert in der App keine Werbung aus. [Datenschutzerklärung von Google](https://policies.google.com/privacy)
+- **Firebase (Google)**:
+  - *Crashlytics* — Absturz- und Fehlerberichte: Stacktraces, Betriebssystemversion, Gerätemodell, Installations-ID.
+  - *Analytics* — Nutzungsereignisse der App, verknüpft mit einer App-Instanz-ID.
 - **Unity Ads** – liefert Werbung über die Mediation von Unity LevelPlay aus. Erhebt Werbe-ID, Geräteinformationen, Interaktionen mit Werbung und SDK-Diagnosedaten. [Datenschutzerklärung von Unity](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** – liefert Werbung über die Mediation von Unity LevelPlay aus. Erhebt Werbe-ID, Geräteinformationen, Interaktionen mit Werbung und SDK-Diagnosedaten. [Datenschutzerklärung von Liftoff](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapur) – liefert Werbung über die Mediation von Unity LevelPlay aus. Erhebt Werbe-ID, IP-Adresse und den daraus abgeleiteten ungefähren Standort, Geräteinformationen, Interaktionen mit Werbung und SDK-Diagnosedaten. [Datenschutzerklärung von Pangle](https://www.pangleglobal.com/privacy/enduser-en)
@@ -36,6 +39,8 @@ Die Werbenetzwerke sind für die von ihnen erhobenen Daten eigenständige Verant
 |---|---|
 | Personalisierte Werbung | Deine Einwilligung (Art. 6 Abs. 1 lit. a) |
 | Nicht personalisierte Werbung und Werbemessung | Deine Einwilligung oder unser berechtigtes Interesse an der Finanzierung der kostenlosen Version der App (Art. 6 Abs. 1 lit. a oder f), wie im Einwilligungsformular angegeben |
+| Absturzberichte | Unser berechtigtes Interesse an einer stabilen und funktionsfähigen App (Art. 6 Abs. 1 lit. f) |
+| Nutzungsanalyse | Unser berechtigtes Interesse, die App zu verstehen und zu verbessern (Art. 6 Abs. 1 lit. f) |
 | Hinweis auf Updates | Unser berechtigtes Interesse, die App aktuell zu halten (Art. 6 Abs. 1 lit. f) |
 | Beantwortung deiner Nachrichten | Unser berechtigtes Interesse, dir zu antworten (Art. 6 Abs. 1 lit. f) |
 
@@ -52,6 +57,8 @@ Einige der genannten Dienste verarbeiten Daten außerhalb des Europäischen Wirt
 ## Speicherdauer
 
 - **Von Werbenetzwerken erhobene Daten** – werden nach deren eigenen Datenschutzerklärungen gespeichert.
+- **Absturzberichte (Crashlytics)** — werden von Google 90 Tage gespeichert.
+- **Analysedaten** — werden gemäß den Aufbewahrungseinstellungen von Google für Firebase Analytics gespeichert.
 - **Deine Nachrichten an uns** – werden so lange aufbewahrt, wie es zur Bearbeitung deiner Anfrage nötig ist, und danach gelöscht.
 
 ## Deine Rechte

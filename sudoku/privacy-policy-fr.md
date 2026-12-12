@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Dernière mise à jour : 7 décembre 2026*
+*Dernière mise à jour : 12 décembre 2026*
 
 La présente Politique de confidentialité explique comment les données personnelles sont traitées lorsque vous utilisez l'application mobile Brainzu Sudoku (« l'Application »).
 
@@ -13,14 +13,17 @@ E-mail : [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Données stockées sur votre appareil
 
-L'Application ne nécessite pas de compte. Votre partie en cours, vos statistiques et votre progression dans la partie du jour, ainsi que vos réglages (comme la langue et le thème), sont stockés uniquement sur votre appareil et ne nous sont jamais envoyés.
+L'Application ne nécessite pas de compte. Votre partie en cours, vos statistiques et votre progression dans la partie du jour, ainsi que vos réglages (comme la langue et le thème), sont stockés uniquement sur votre appareil et ne nous sont jamais envoyés. Les rapports de plantage et des événements de jeu (par exemple, qu'une partie a été commencée ou gagnée) sont envoyés à Firebase, voir ci-dessous.
 
 ## Données traitées par des services tiers
 
-L'Application affiche des publicités. Elle utilise les services suivants, qui traitent des données telles que des identifiants d'appareil (identifiant publicitaire, identifiant d'installation), l'adresse IP, des informations sur l'appareil et le système d'exploitation, ainsi que les interactions avec l'application ou les publicités :
+L'Application affiche des publicités et collecte des rapports de plantage et des statistiques d'utilisation. Elle utilise les services suivants, qui traitent des données telles que des identifiants d'appareil (identifiant publicitaire, identifiant d'installation), l'adresse IP, des informations sur l'appareil et le système d'exploitation, ainsi que les interactions avec l'application ou les publicités :
 
 - **Unity LevelPlay** (Unity Technologies) — médiation publicitaire : choisit le réseau publicitaire qui diffuse chaque annonce et mesure les publicités. Collecte l'identifiant publicitaire, des informations sur l'appareil, les interactions avec les publicités et des diagnostics du SDK. [Politique de confidentialité d'Unity](https://unity.com/legal/privacy-policy)
 - **Google User Messaging Platform** (Google) — affiche le formulaire de consentement et enregistre vos choix. Traite des informations sur l'appareil, l'adresse IP et les choix que vous faites. Ne diffuse pas de publicités dans l'Application. [Règles de confidentialité de Google](https://policies.google.com/privacy)
+- **Firebase (Google)** :
+  - *Crashlytics* — rapports de plantage et d'erreur : traces de pile, version du système, modèle de l'appareil, identifiant d'installation.
+  - *Analytics* — événements d'utilisation de l'application, liés à un identifiant d'instance de l'application.
 - **Unity Ads** — diffuse des publicités via la médiation Unity LevelPlay. Collecte l'identifiant publicitaire, des informations sur l'appareil, les interactions avec les publicités et des diagnostics du SDK. [Politique de confidentialité d'Unity](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — diffuse des publicités via la médiation Unity LevelPlay. Collecte l'identifiant publicitaire, des informations sur l'appareil, les interactions avec les publicités et des diagnostics du SDK. [Politique de confidentialité de Liftoff](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapour) — diffuse des publicités via la médiation Unity LevelPlay. Collecte l'identifiant publicitaire, l'adresse IP et la localisation approximative qui en est déduite, des informations sur l'appareil, les interactions avec les publicités et des diagnostics du SDK. [Politique de confidentialité de Pangle](https://www.pangleglobal.com/privacy/enduser-en)
@@ -36,6 +39,8 @@ Les réseaux publicitaires agissent en tant que responsables du traitement indé
 |---|---|
 | Publicités personnalisées | Votre consentement (art. 6, par. 1, a) |
 | Publicités non personnalisées et mesure des publicités | Votre consentement ou notre intérêt légitime à financer la version gratuite de l'Application (art. 6, par. 1, a ou f), comme indiqué dans le formulaire de consentement |
+| Rapports de plantage | Notre intérêt légitime à assurer la stabilité et le bon fonctionnement de l'Application (art. 6, par. 1, point f) |
+| Statistiques d'utilisation | Notre intérêt légitime à comprendre et améliorer l'Application (art. 6, par. 1, point f) |
 | Vous signaler les mises à jour | Notre intérêt légitime à maintenir l'Application à jour (art. 6, par. 1, f) |
 | Répondre à vos messages | Notre intérêt légitime à vous répondre (art. 6, par. 1, f) |
 
@@ -52,6 +57,8 @@ Certains des services ci-dessus traitent des données en dehors de l'Espace éco
 ## Durée de conservation
 
 - **Données collectées par les réseaux publicitaires** — conservées conformément à leurs propres politiques de confidentialité.
+- **Rapports de plantage (Crashlytics)** — conservés par Google pendant 90 jours.
+- **Données d'analyse** — conservées selon les paramètres de conservation de Google pour Firebase Analytics.
 - **Vos messages** — conservés le temps nécessaire au traitement de votre demande, puis supprimés.
 
 ## Vos droits

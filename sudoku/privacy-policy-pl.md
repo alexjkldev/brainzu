@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*Ostatnia aktualizacja: 7 grudnia 2026 r.*
+*Ostatnia aktualizacja: 12 grudnia 2026 r.*
 
 Niniejsza Polityka prywatności wyjaśnia, w jaki sposób przetwarzane są dane osobowe podczas korzystania z aplikacji mobilnej Brainzu Sudoku („Aplikacja”).
 
@@ -13,14 +13,17 @@ E-mail: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Dane przechowywane na Twoim urządzeniu
 
-Aplikacja nie wymaga konta. Bieżąca gra, Twoje statystyki i postępy w grze dnia, a także ustawienia (na przykład język i motyw) są przechowywane wyłącznie na Twoim urządzeniu i nigdy nie są do nas wysyłane.
+Aplikacja nie wymaga konta. Bieżąca gra, Twoje statystyki i postępy w grze dnia, a także ustawienia (na przykład język i motyw) są przechowywane wyłącznie na Twoim urządzeniu i nigdy nie są do nas wysyłane. Raporty o awariach i zdarzenia z gry (na przykład rozpoczęcie lub wygranie gry) są wysyłane do Firebase, zob. poniżej.
 
 ## Dane przetwarzane przez usługi zewnętrzne
 
-Aplikacja wyświetla reklamy. Korzysta z następujących usług, które przetwarzają dane takie jak identyfikatory urządzenia (identyfikator reklamowy, identyfikator instalacji), adres IP, informacje o urządzeniu i systemie operacyjnym oraz interakcje z aplikacją lub reklamami:
+Aplikacja wyświetla reklamy oraz zbiera raporty o awariach i statystyki korzystania. Korzysta z następujących usług, które przetwarzają dane takie jak identyfikatory urządzenia (identyfikator reklamowy, identyfikator instalacji), adres IP, informacje o urządzeniu i systemie operacyjnym oraz interakcje z aplikacją lub reklamami:
 
 - **Unity LevelPlay** (Unity Technologies) — mediacja reklam: wybiera, która sieć reklamowa wyświetla daną reklamę, i mierzy reklamy. Zbiera identyfikator reklamowy, informacje o urządzeniu, interakcje z reklamami i dane diagnostyczne SDK. [Polityka prywatności Unity](https://unity.com/legal/privacy-policy)
 - **Google User Messaging Platform** (Google) — wyświetla formularz zgody i zapisuje Twoje wybory. Przetwarza informacje o urządzeniu, adres IP oraz dokonane przez Ciebie wybory. Nie wyświetla reklam w Aplikacji. [Polityka prywatności Google](https://policies.google.com/privacy)
+- **Firebase (Google)**:
+  - *Crashlytics* — raporty o awariach i błędach: ślady stosu, wersja systemu, model urządzenia, identyfikator instalacji.
+  - *Analytics* — zdarzenia korzystania z aplikacji powiązane z identyfikatorem instancji aplikacji.
 - **Unity Ads** — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay. Zbiera identyfikator reklamowy, informacje o urządzeniu, interakcje z reklamami i dane diagnostyczne SDK. [Polityka prywatności Unity](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay. Zbiera identyfikator reklamowy, informacje o urządzeniu, interakcje z reklamami i dane diagnostyczne SDK. [Polityka prywatności Liftoff](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapur) — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay. Zbiera identyfikator reklamowy, adres IP i ustaloną na jego podstawie przybliżoną lokalizację, informacje o urządzeniu, interakcje z reklamami i dane diagnostyczne SDK. [Polityka prywatności Pangle](https://www.pangleglobal.com/privacy/enduser-en)
@@ -36,6 +39,8 @@ Sieci reklamowe działają jako niezależni administratorzy zbieranych przez sie
 |---|---|
 | Reklamy spersonalizowane | Twoja zgoda (art. 6 ust. 1 lit. a) |
 | Reklamy niespersonalizowane i pomiar reklam | Twoja zgoda lub nasz prawnie uzasadniony interes w finansowaniu bezpłatnej wersji Aplikacji (art. 6 ust. 1 lit. a lub f), zgodnie z informacją w formularzu zgody |
+| Raportowanie awarii | Nasz prawnie uzasadniony interes w stabilnym i prawidłowym działaniu Aplikacji (art. 6 ust. 1 lit. f) |
+| Analityka korzystania | Nasz prawnie uzasadniony interes w zrozumieniu i ulepszaniu Aplikacji (art. 6 ust. 1 lit. f) |
 | Informowanie o aktualizacjach | Nasz prawnie uzasadniony interes w utrzymywaniu Aplikacji w aktualnej wersji (art. 6 ust. 1 lit. f) |
 | Odpowiadanie na Twoje wiadomości | Nasz prawnie uzasadniony interes w udzieleniu Ci odpowiedzi (art. 6 ust. 1 lit. f) |
 
@@ -52,6 +57,8 @@ Niektóre z powyższych usług przetwarzają dane poza Europejskim Obszarem Gosp
 ## Okres przechowywania
 
 - **Dane zbierane przez sieci reklamowe** — przechowywane zgodnie z ich własnymi politykami prywatności.
+- **Raporty o awariach (Crashlytics)** — przechowywane przez Google przez 90 dni.
+- **Dane analityczne** — przechowywane zgodnie z ustawieniami przechowywania Google dla Firebase Analytics.
 - **Twoje wiadomości do nas** — przechowywane tak długo, jak jest to potrzebne do obsługi Twojego zapytania, a następnie usuwane.
 
 ## Twoje prawa

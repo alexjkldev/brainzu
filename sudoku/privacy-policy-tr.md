@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-*Son güncelleme: 7 Aralık 2026*
+*Son güncelleme: 12 Aralık 2026*
 
 Bu Gizlilik Politikası, Brainzu Sudoku mobil uygulamasını ("Uygulama") kullandığında kişisel verilerin nasıl işlendiğini açıklar.
 
@@ -13,14 +13,17 @@ E-posta: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Cihazında saklanan veriler
 
-Uygulama hesap gerektirmez. Devam eden oyunun, istatistiklerin ve günlük oyundaki ilerlemen ile ayarların (dil ve tema gibi) yalnızca cihazında saklanır ve bize asla gönderilmez.
+Uygulama hesap gerektirmez. Devam eden oyunun, istatistiklerin ve günlük oyundaki ilerlemen ile ayarların (dil ve tema gibi) yalnızca cihazında saklanır ve bize asla gönderilmez. Çökme raporları ve oyun olayları (örneğin bir oyunun başlatıldığı veya kazanıldığı) Firebase'e gönderilir, aşağıya bakın.
 
 ## Üçüncü taraf hizmetlerin işlediği veriler
 
-Uygulama reklam gösterir. Cihaz tanımlayıcıları (reklam kimliği, kurulum kimliği), IP adresi, cihaz ve işletim sistemi bilgileri ile uygulama veya reklam etkileşimleri gibi verileri işleyen aşağıdaki hizmetleri kullanır:
+Uygulama reklam gösterir, çökme raporları ve kullanım istatistikleri toplar. Cihaz tanımlayıcıları (reklam kimliği, kurulum kimliği), IP adresi, cihaz ve işletim sistemi bilgileri ile uygulama veya reklam etkileşimleri gibi verileri işleyen aşağıdaki hizmetleri kullanır:
 
 - **Unity LevelPlay** (Unity Technologies) — reklam aracılığı: her reklamı hangi reklam ağının sunacağını seçer ve reklamları ölçer. Reklam kimliğini, cihaz bilgilerini, reklam etkileşimlerini ve SDK tanılama verilerini toplar. [Unity Gizlilik Politikası](https://unity.com/legal/privacy-policy)
 - **Google User Messaging Platform** (Google) — onay formunu gösterir ve seçimlerini saklar. Cihaz bilgilerini, IP adresini ve yaptığın seçimleri işler. Uygulamada reklam sunmaz. [Google Gizlilik Politikası](https://policies.google.com/privacy)
+- **Firebase (Google)**:
+  - *Crashlytics* — çökme ve hata raporları: yığın izleri, işletim sistemi sürümü, cihaz modeli, kurulum kimliği.
+  - *Analytics* — bir uygulama örneği kimliğine bağlı uygulama kullanım olayları.
 - **Unity Ads** — Unity LevelPlay aracılığıyla reklam sunar. Reklam kimliğini, cihaz bilgilerini, reklam etkileşimlerini ve SDK tanılama verilerini toplar. [Unity Gizlilik Politikası](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — Unity LevelPlay aracılığıyla reklam sunar. Reklam kimliğini, cihaz bilgilerini, reklam etkileşimlerini ve SDK tanılama verilerini toplar. [Liftoff Gizlilik Politikası](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapur) — Unity LevelPlay aracılığıyla reklam sunar. Reklam kimliğini, IP adresini ve buna dayanarak belirlenen yaklaşık konumu, cihaz bilgilerini, reklam etkileşimlerini ve SDK tanılama verilerini toplar. [Pangle Gizlilik Politikası](https://www.pangleglobal.com/privacy/enduser-en)
@@ -36,6 +39,8 @@ Reklam ağları, topladıkları veriler için bağımsız veri sorumlusu olarak 
 |---|---|
 | Kişiselleştirilmiş reklamlar | Onayın (md. 6(1)(a)) |
 | Kişiselleştirilmemiş reklamlar ve reklam ölçümü | Onayın veya Uygulamanın ücretsiz sürümünü finanse etmeye yönelik meşru menfaatimiz (md. 6(1)(a) veya (f)), onay formunda belirtildiği şekilde |
+| Çökme raporlama | Uygulamanın kararlı ve doğru çalışmasına yönelik meşru menfaatimiz (md. 6(1)(f)) |
+| Kullanım analizi | Uygulamayı anlamaya ve geliştirmeye yönelik meşru menfaatimiz (md. 6(1)(f)) |
 | Güncellemelerden haberdar etme | Uygulamayı güncel tutmaya yönelik meşru menfaatimiz (md. 6(1)(f)) |
 | Mesajlarına yanıt verme | Sana yanıt vermeye yönelik meşru menfaatimiz (md. 6(1)(f)) |
 
@@ -52,6 +57,8 @@ Yukarıdaki hizmetlerden bazıları verileri Avrupa Ekonomik Alanı dışında, 
 ## Saklama süresi
 
 - **Reklam ağlarının topladığı veriler** — kendi gizlilik politikalarına göre saklanır.
+- **Çökme raporları (Crashlytics)** — Google tarafından 90 gün saklanır.
+- **Analiz verileri** — Google'ın Firebase Analytics saklama ayarlarına göre saklanır.
 - **Bize gönderdiğin mesajlar** — talebini sonuçlandırmak için gerektiği sürece saklanır, ardından silinir.
 
 ## Hakların

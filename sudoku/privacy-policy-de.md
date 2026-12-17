@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-*Zuletzt aktualisiert: 12. Dezember 2026*
+*Zuletzt aktualisiert: 17. Dezember 2026*
 
 Diese Datenschutzerklärung erläutert, wie personenbezogene Daten verarbeitet werden, wenn du die mobile App Brainzu Sudoku („die App“) nutzt.
 
@@ -27,6 +27,7 @@ Die App zeigt Werbung und erfasst Absturzberichte und Nutzungsstatistiken. Sie n
 - **Unity Ads** – liefert Werbung über die Mediation von Unity LevelPlay aus. Erhebt Werbe-ID, Geräteinformationen, Interaktionen mit Werbung und SDK-Diagnosedaten. [Datenschutzerklärung von Unity](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** – liefert Werbung über die Mediation von Unity LevelPlay aus. Erhebt Werbe-ID, Geräteinformationen, Interaktionen mit Werbung und SDK-Diagnosedaten. [Datenschutzerklärung von Liftoff](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapur) – liefert Werbung über die Mediation von Unity LevelPlay aus. Erhebt Werbe-ID, IP-Adresse und den daraus abgeleiteten ungefähren Standort, Geräteinformationen, Interaktionen mit Werbung und SDK-Diagnosedaten. [Datenschutzerklärung von Pangle](https://www.pangleglobal.com/privacy/enduser-en)
+- **InMobi** (InMobi Technology Services Pte. Ltd., Singapur) – liefert Werbung über die Mediation von Unity LevelPlay aus. Erhebt Werbe-ID, IP-Adresse und den daraus abgeleiteten ungefähren Standort, Geräteinformationen, Interaktionen mit Werbung und SDK-Diagnosedaten. [Datenschutzerklärung von InMobi](https://advertising.inmobi.com/privacy-policy)
 - **Yandex Ads** (Yandex Europe AG, Schweiz) – liefert Werbung über die Mediation von Unity LevelPlay aus. Erhebt Werbe-ID, IP-Adresse, Geräteinformationen (einschließlich Mobilfunkanbieter), Interaktionen mit Werbung und SDK-Diagnosedaten, einschließlich Absturzberichten des eigenen SDK (Yandex AppMetrica). [Datenschutzerklärung von Yandex Ads](https://yandex.com/legal/international_ads_privacy_policy/en/)
 
 Beim Start fragt die App im **App Store** (Apple) bzw. bei **Google Play** (Google) ab, welche Version der App aktuell ist, um dich über verfügbare Updates zu informieren. Wie bei jeder Anfrage über das Internet erhält der Store dabei deine IP-Adresse und grundlegende Geräteinformationen; die App sendet dabei keine Kennungen. [Datenschutzrichtlinie von Apple](https://www.apple.com/legal/privacy/) · [Datenschutzerklärung von Google](https://policies.google.com/privacy)
@@ -52,7 +53,7 @@ Unter iOS erfordert personalisierte Werbung außerdem deine Erlaubnis über App 
 
 ## Übermittlung in Drittländer
 
-Einige der genannten Dienste verarbeiten Daten außerhalb des Europäischen Wirtschaftsraums, insbesondere in den USA (Google, Apple, Unity, Liftoff), in Singapur und den USA (Pangle) sowie in der Schweiz und in Russland (Yandex); ihre Konzerngesellschaften und Dienstleister können aus weiteren Ländern auf Daten zugreifen. Solche Übermittlungen stützen sich auf das EU-US Data Privacy Framework, sofern der Empfänger danach zertifiziert ist, oder auf die Standardvertragsklauseln der Europäischen Kommission.
+Einige der genannten Dienste verarbeiten Daten außerhalb des Europäischen Wirtschaftsraums, insbesondere in den USA (Google, Apple, Unity, Liftoff), in Singapur und den USA (Pangle), in Singapur (InMobi) sowie in der Schweiz und in Russland (Yandex); ihre Konzerngesellschaften und Dienstleister können aus weiteren Ländern auf Daten zugreifen. Solche Übermittlungen stützen sich auf das EU-US Data Privacy Framework, sofern der Empfänger danach zertifiziert ist, oder auf die Standardvertragsklauseln der Europäischen Kommission.
 
 ## Speicherdauer
 

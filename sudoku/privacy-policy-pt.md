@@ -1,6 +1,6 @@
 # Política de privacidade
 
-*Última atualização: 12 de dezembro de 2026*
+*Última atualização: 17 de dezembro de 2026*
 
 Esta Política de privacidade explica como os dados pessoais são tratados quando você usa o aplicativo móvel Brainzu Sudoku ("o Aplicativo").
 
@@ -27,6 +27,7 @@ O Aplicativo exibe anúncios e coleta relatórios de falhas e estatísticas de u
 - **Unity Ads** — exibe anúncios por meio da mediação do Unity LevelPlay. Coleta ID de publicidade, informações do dispositivo, interações com anúncios e diagnósticos do SDK. [Política de privacidade da Unity](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — exibe anúncios por meio da mediação do Unity LevelPlay. Coleta ID de publicidade, informações do dispositivo, interações com anúncios e diagnósticos do SDK. [Política de privacidade da Liftoff](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapura) — exibe anúncios por meio da mediação do Unity LevelPlay. Coleta ID de publicidade, endereço IP e a localização aproximada derivada dele, informações do dispositivo, interações com anúncios e diagnósticos do SDK. [Política de privacidade da Pangle](https://www.pangleglobal.com/privacy/enduser-en)
+- **InMobi** (InMobi Technology Services Pte. Ltd., Singapura) — exibe anúncios por meio da mediação do Unity LevelPlay. Coleta ID de publicidade, endereço IP e a localização aproximada derivada dele, informações do dispositivo, interações com anúncios e diagnósticos do SDK. [Política de privacidade da InMobi](https://advertising.inmobi.com/privacy-policy)
 - **Yandex Ads** (Yandex Europe AG, Suíça) — exibe anúncios por meio da mediação do Unity LevelPlay. Coleta ID de publicidade, endereço IP, informações do dispositivo (incluindo a operadora móvel), interações com anúncios e diagnósticos do SDK, incluindo relatórios de falhas do próprio SDK (Yandex AppMetrica). [Política de privacidade da Yandex Ads](https://yandex.com/legal/international_ads_privacy_policy/en/)
 
 Ao ser iniciado, o Aplicativo consulta a **App Store** (Apple) ou o **Google Play** (Google) para saber qual é a versão atual do Aplicativo e avisar você quando houver uma atualização. Como em qualquer solicitação pela internet, a loja recebe seu endereço IP e informações básicas do dispositivo; o Aplicativo não envia nenhum identificador nessa consulta. [Política de privacidade da Apple](https://www.apple.com/legal/privacy/) · [Política de privacidade do Google](https://policies.google.com/privacy)
@@ -52,7 +53,7 @@ No iOS, os anúncios personalizados também exigem sua permissão pelo App Track
 
 ## Transferências internacionais
 
-Alguns dos serviços acima tratam dados fora do Espaço Econômico Europeu, em especial nos Estados Unidos (Google, Apple, Unity, Liftoff), em Singapura e nos Estados Unidos (Pangle) e na Suíça e na Rússia (Yandex), e as empresas de seus grupos e prestadores de serviços podem acessar os dados a partir de outros países. Essas transferências se baseiam no Quadro de Privacidade de Dados UE-EUA, quando o destinatário é certificado nele, ou nas Cláusulas Contratuais Padrão da Comissão Europeia.
+Alguns dos serviços acima tratam dados fora do Espaço Econômico Europeu, em especial nos Estados Unidos (Google, Apple, Unity, Liftoff), em Singapura e nos Estados Unidos (Pangle), em Singapura (InMobi) e na Suíça e na Rússia (Yandex), e as empresas de seus grupos e prestadores de serviços podem acessar os dados a partir de outros países. Essas transferências se baseiam no Quadro de Privacidade de Dados UE-EUA, quando o destinatário é certificado nele, ou nas Cláusulas Contratuais Padrão da Comissão Europeia.
 
 ## Retenção
 

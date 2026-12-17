@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-*Son güncelleme: 12 Aralık 2026*
+*Son güncelleme: 17 Aralık 2026*
 
 Bu Gizlilik Politikası, Brainzu Sudoku mobil uygulamasını ("Uygulama") kullandığında kişisel verilerin nasıl işlendiğini açıklar.
 
@@ -27,6 +27,7 @@ Uygulama reklam gösterir, çökme raporları ve kullanım istatistikleri toplar
 - **Unity Ads** — Unity LevelPlay aracılığıyla reklam sunar. Reklam kimliğini, cihaz bilgilerini, reklam etkileşimlerini ve SDK tanılama verilerini toplar. [Unity Gizlilik Politikası](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — Unity LevelPlay aracılığıyla reklam sunar. Reklam kimliğini, cihaz bilgilerini, reklam etkileşimlerini ve SDK tanılama verilerini toplar. [Liftoff Gizlilik Politikası](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapur) — Unity LevelPlay aracılığıyla reklam sunar. Reklam kimliğini, IP adresini ve buna dayanarak belirlenen yaklaşık konumu, cihaz bilgilerini, reklam etkileşimlerini ve SDK tanılama verilerini toplar. [Pangle Gizlilik Politikası](https://www.pangleglobal.com/privacy/enduser-en)
+- **InMobi** (InMobi Technology Services Pte. Ltd., Singapur) — Unity LevelPlay aracılığıyla reklam sunar. Reklam kimliğini, IP adresini ve buna dayanarak belirlenen yaklaşık konumu, cihaz bilgilerini, reklam etkileşimlerini ve SDK tanılama verilerini toplar. [InMobi Gizlilik Politikası](https://advertising.inmobi.com/privacy-policy)
 - **Yandex Ads** (Yandex Europe AG, İsviçre) — Unity LevelPlay aracılığıyla reklam sunar. Reklam kimliğini, IP adresini, cihaz bilgilerini (mobil operatör dahil), reklam etkileşimlerini ve kendi SDK'sının çökme raporları (Yandex AppMetrica) dahil SDK tanılama verilerini toplar. [Yandex Ads Gizlilik Politikası](https://yandex.com/legal/international_ads_privacy_policy/en/)
 
 Uygulama açılırken, güncelleme olduğunda seni haberdar etmek için **App Store**'a (Apple) veya **Google Play**'e (Google) Uygulamanın güncel sürümünü sorar. İnternet üzerinden yapılan her istekte olduğu gibi, mağaza bu sırada IP adresini ve temel cihaz bilgilerini alır; Uygulama bu istekle hiçbir tanımlayıcı göndermez. [Apple Gizlilik Politikası](https://www.apple.com/legal/privacy/) · [Google Gizlilik Politikası](https://policies.google.com/privacy)
@@ -52,7 +53,7 @@ iOS'ta kişiselleştirilmiş reklamlar ayrıca App Tracking Transparency aracıl
 
 ## Uluslararası aktarımlar
 
-Yukarıdaki hizmetlerden bazıları verileri Avrupa Ekonomik Alanı dışında, özellikle Amerika Birleşik Devletleri'nde (Google, Apple, Unity, Liftoff), Singapur ve Amerika Birleşik Devletleri'nde (Pangle) ve İsviçre ile Rusya'da (Yandex) işler; grup şirketleri ve hizmet sağlayıcıları verilere başka ülkelerden erişebilir. Bu aktarımlar, alıcı sertifikalıysa AB–ABD Veri Gizliliği Çerçevesi'ne (EU–US Data Privacy Framework), değilse Avrupa Komisyonu'nun Standart Sözleşme Hükümleri'ne dayanır.
+Yukarıdaki hizmetlerden bazıları verileri Avrupa Ekonomik Alanı dışında, özellikle Amerika Birleşik Devletleri'nde (Google, Apple, Unity, Liftoff), Singapur ve Amerika Birleşik Devletleri'nde (Pangle), Singapur'da (InMobi) ve İsviçre ile Rusya'da (Yandex) işler; grup şirketleri ve hizmet sağlayıcıları verilere başka ülkelerden erişebilir. Bu aktarımlar, alıcı sertifikalıysa AB–ABD Veri Gizliliği Çerçevesi'ne (EU–US Data Privacy Framework), değilse Avrupa Komisyonu'nun Standart Sözleşme Hükümleri'ne dayanır.
 
 ## Saklama süresi
 

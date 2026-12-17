@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*Ostatnia aktualizacja: 12 grudnia 2026 r.*
+*Ostatnia aktualizacja: 17 grudnia 2026 r.*
 
 Niniejsza Polityka prywatności wyjaśnia, w jaki sposób przetwarzane są dane osobowe podczas korzystania z aplikacji mobilnej Brainzu Sudoku („Aplikacja”).
 
@@ -27,6 +27,7 @@ Aplikacja wyświetla reklamy oraz zbiera raporty o awariach i statystyki korzyst
 - **Unity Ads** — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay. Zbiera identyfikator reklamowy, informacje o urządzeniu, interakcje z reklamami i dane diagnostyczne SDK. [Polityka prywatności Unity](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay. Zbiera identyfikator reklamowy, informacje o urządzeniu, interakcje z reklamami i dane diagnostyczne SDK. [Polityka prywatności Liftoff](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapur) — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay. Zbiera identyfikator reklamowy, adres IP i ustaloną na jego podstawie przybliżoną lokalizację, informacje o urządzeniu, interakcje z reklamami i dane diagnostyczne SDK. [Polityka prywatności Pangle](https://www.pangleglobal.com/privacy/enduser-en)
+- **InMobi** (InMobi Technology Services Pte. Ltd., Singapur) — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay. Zbiera identyfikator reklamowy, adres IP i ustaloną na jego podstawie przybliżoną lokalizację, informacje o urządzeniu, interakcje z reklamami i dane diagnostyczne SDK. [Polityka prywatności InMobi](https://advertising.inmobi.com/privacy-policy)
 - **Yandex Ads** (Yandex Europe AG, Szwajcaria) — wyświetla reklamy za pośrednictwem mediacji Unity LevelPlay. Zbiera identyfikator reklamowy, adres IP, informacje o urządzeniu (w tym operatora sieci komórkowej), interakcje z reklamami i dane diagnostyczne SDK, w tym raporty o awariach własnego SDK (Yandex AppMetrica). [Polityka prywatności Yandex Ads](https://yandex.com/legal/international_ads_privacy_policy/en/)
 
 Przy uruchomieniu Aplikacja pyta **App Store** (Apple) lub **Google Play** (Google), która wersja Aplikacji jest aktualna, aby poinformować Cię o dostępnej aktualizacji. Jak przy każdym zapytaniu przez internet, sklep otrzymuje przy tym Twój adres IP i podstawowe informacje o urządzeniu; Aplikacja nie wysyła z tym zapytaniem żadnych identyfikatorów. [Polityka prywatności Apple](https://www.apple.com/legal/privacy/) · [Polityka prywatności Google](https://policies.google.com/privacy)
@@ -52,7 +53,7 @@ W systemie iOS reklamy spersonalizowane wymagają również Twojego pozwolenia w
 
 ## Przekazywanie danych za granicę
 
-Niektóre z powyższych usług przetwarzają dane poza Europejskim Obszarem Gospodarczym, w szczególności w Stanach Zjednoczonych (Google, Apple, Unity, Liftoff), w Singapurze i Stanach Zjednoczonych (Pangle) oraz w Szwajcarii i Rosji (Yandex), a spółki z ich grup i ich dostawcy usług mogą uzyskiwać dostęp do danych z innych krajów. Takie przekazywanie opiera się na Ramach ochrony danych UE–USA (EU–US Data Privacy Framework), jeśli odbiorca posiada w nich certyfikat, lub na standardowych klauzulach umownych Komisji Europejskiej.
+Niektóre z powyższych usług przetwarzają dane poza Europejskim Obszarem Gospodarczym, w szczególności w Stanach Zjednoczonych (Google, Apple, Unity, Liftoff), w Singapurze i Stanach Zjednoczonych (Pangle), w Singapurze (InMobi) oraz w Szwajcarii i Rosji (Yandex), a spółki z ich grup i ich dostawcy usług mogą uzyskiwać dostęp do danych z innych krajów. Takie przekazywanie opiera się na Ramach ochrony danych UE–USA (EU–US Data Privacy Framework), jeśli odbiorca posiada w nich certyfikat, lub na standardowych klauzulach umownych Komisji Europejskiej.
 
 ## Okres przechowywania
 

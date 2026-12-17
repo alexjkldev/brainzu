@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 12, 2026*
+*Last updated: December 17, 2026*
 
 This Privacy Policy explains how personal data is processed when you use the Brainzu Sudoku mobile app ("the App").
 
@@ -27,6 +27,7 @@ The App shows ads and collects crash reports and usage statistics. It uses the f
 - **Unity Ads** — serves ads through Unity LevelPlay mediation. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — serves ads through Unity LevelPlay mediation. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Liftoff Privacy Policy](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapore) — serves ads through Unity LevelPlay mediation. Collects advertising ID, IP address and approximate location derived from it, device information, ad interactions and SDK diagnostics. [Pangle Privacy Policy](https://www.pangleglobal.com/privacy/enduser-en)
+- **InMobi** (InMobi Technology Services Pte. Ltd., Singapore) — serves ads through Unity LevelPlay mediation. Collects advertising ID, IP address and approximate location derived from it, device information, ad interactions and SDK diagnostics. [InMobi Privacy Policy](https://advertising.inmobi.com/privacy-policy)
 - **Yandex Ads** (Yandex Europe AG, Switzerland) — serves ads through Unity LevelPlay mediation. Collects advertising ID, IP address, device information (including mobile operator), ad interactions and SDK diagnostics, including crash reports of its own SDK (Yandex AppMetrica). [Yandex Ads Privacy Policy](https://yandex.com/legal/international_ads_privacy_policy/en/)
 
 When the App starts, it asks the **App Store** (Apple) or **Google Play** (Google) which version of the App is current, to tell you when an update is available. Like any request over the internet, this reveals your IP address and basic device information to the store; the App sends no identifiers with it. [Apple Privacy Policy](https://www.apple.com/legal/privacy/) · [Google Privacy Policy](https://policies.google.com/privacy)
@@ -52,7 +53,7 @@ On iOS, personalised ads also require your permission through App Tracking Trans
 
 ## International Transfers
 
-Some of the services above process data outside the European Economic Area, in particular in the United States (Google, Apple, Unity, Liftoff) and in Singapore and the United States (Pangle) and in Switzerland and Russia (Yandex), and their group companies and service providers may access data from other countries. Such transfers rely on the EU–US Data Privacy Framework where the recipient is certified under it, or on the European Commission's Standard Contractual Clauses.
+Some of the services above process data outside the European Economic Area, in particular in the United States (Google, Apple, Unity, Liftoff) and in Singapore and the United States (Pangle), in Singapore (InMobi) and in Switzerland and Russia (Yandex), and their group companies and service providers may access data from other countries. Such transfers rely on the EU–US Data Privacy Framework where the recipient is certified under it, or on the European Commission's Standard Contractual Clauses.
 
 ## Retention
 

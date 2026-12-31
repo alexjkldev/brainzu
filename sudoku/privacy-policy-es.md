@@ -82,7 +82,7 @@ Algunos de los servicios anteriores tratan datos fuera del Espacio Económico Eu
 ## Plazos de conservación
 
 - **Resultados semanales** — se conservan 30 días después del final de la semana y luego se eliminan automáticamente, normalmente en el plazo de un día.
-- **Perfil de jugador**, incluidas las medallas, — se conserva hasta que lo elimines o hasta que pasen 12 meses sin actividad; después se elimina automáticamente.
+- **Perfil de jugador** (incluidas las medallas) — se conserva hasta que lo elimines o hasta que pasen 12 meses sin actividad; después se elimina automáticamente.
 - **Registros del servidor de las solicitudes a la clasificación**, incluida la dirección IP — hasta 30 días.
 - **Informes de fallos (Crashlytics)** — Google los conserva durante 90 días.
 - **Datos de analítica** — se conservan según la configuración de conservación de Google para Firebase Analytics.

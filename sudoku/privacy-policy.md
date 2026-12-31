@@ -82,7 +82,7 @@ Some of the services above process data outside the European Economic Area, in p
 ## Retention
 
 - **Weekly results** — kept for 30 days after the end of the week, then deleted automatically, usually within a day.
-- **Player profile**, including medals, — kept until you delete it, or until 12 months without activity, after which it is deleted automatically.
+- **Player profile** (including medals) — kept until you delete it, or until 12 months without activity, after which it is deleted automatically.
 - **Server logs of leaderboard requests**, including the IP address — up to 30 days.
 - **Crash reports (Crashlytics)** — retained by Google for 90 days.
 - **Analytics data** — retained according to Google's retention settings for Firebase Analytics.

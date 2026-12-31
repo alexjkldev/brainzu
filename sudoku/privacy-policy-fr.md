@@ -82,7 +82,7 @@ Certains des services ci-dessus traitent des données en dehors de l'Espace éco
 ## Durées de conservation
 
 - **Résultats de la semaine** — conservés 30 jours après la fin de la semaine, puis supprimés automatiquement, généralement en une journée.
-- **Profil de joueur**, y compris les médailles, — conservé jusqu'à ce que vous le supprimiez ou jusqu'à 12 mois sans activité, après quoi il est supprimé automatiquement.
+- **Profil de joueur** (y compris les médailles) — conservé jusqu'à ce que vous le supprimiez ou jusqu'à 12 mois sans activité, après quoi il est supprimé automatiquement.
 - **Journaux du serveur pour les requêtes du classement**, y compris l'adresse IP — jusqu'à 30 jours.
 - **Rapports de plantage (Crashlytics)** — conservés par Google pendant 90 jours.
 - **Données d'analyse** — conservées selon les paramètres de conservation de Google pour Firebase Analytics.

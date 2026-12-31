@@ -82,7 +82,7 @@ Alcuni dei servizi sopra elencati trattano dati al di fuori dello Spazio economi
 ## Conservazione
 
 - **Risultati settimanali** — conservati per 30 giorni dopo la fine della settimana, poi eliminati automaticamente, di solito entro un giorno.
-- **Profilo giocatore**, comprese le medaglie, — conservato finché non lo elimini o fino a 12 mesi senza attività, dopodiché viene eliminato automaticamente.
+- **Profilo giocatore** (comprese le medaglie) — conservato finché non lo elimini o fino a 12 mesi senza attività, dopodiché viene eliminato automaticamente.
 - **Log del server delle richieste alla classifica**, incluso l'indirizzo IP — fino a 30 giorni.
 - **Report sugli arresti anomali (Crashlytics)** — conservati da Google per 90 giorni.
 - **Dati di analisi** — conservati secondo le impostazioni di conservazione di Google per Firebase Analytics.

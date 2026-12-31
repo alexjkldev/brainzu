@@ -82,7 +82,7 @@ Niektóre z powyższych usług przetwarzają dane poza Europejskim Obszarem Gosp
 ## Okres przechowywania
 
 - **Wyniki tygodnia** — przechowywane przez 30 dni po zakończeniu tygodnia, a następnie usuwane automatycznie, zwykle w ciągu doby.
-- **Profil gracza**, w tym medale, — przechowywany do czasu jego usunięcia przez Ciebie lub do upływu 12 miesięcy bez aktywności, po czym jest usuwany automatycznie.
+- **Profil gracza** (w tym medale) — przechowywany do czasu jego usunięcia przez Ciebie lub do upływu 12 miesięcy bez aktywności, po czym jest usuwany automatycznie.
 - **Dzienniki serwera z zapytaniami do rankingu**, w tym adres IP — do 30 dni.
 - **Raporty o awariach (Crashlytics)** — przechowywane przez Google przez 90 dni.
 - **Dane analityczne** — przechowywane zgodnie z ustawieniami przechowywania Google dla Firebase Analytics.

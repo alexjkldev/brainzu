@@ -82,7 +82,7 @@ Einige der oben genannten Dienste verarbeiten Daten außerhalb des Europäischen
 ## Speicherdauer
 
 - **Wochenergebnisse** — werden 30 Tage nach Ende der Woche aufbewahrt und dann automatisch gelöscht, in der Regel innerhalb eines Tages.
-- **Spielerprofil**, einschließlich der Medaillen, — wird aufbewahrt, bis Sie es löschen oder bis 12 Monate ohne Aktivität vergangen sind; danach wird es automatisch gelöscht.
+- **Spielerprofil** (einschließlich der Medaillen) — wird aufbewahrt, bis Sie es löschen oder bis 12 Monate ohne Aktivität vergangen sind; danach wird es automatisch gelöscht.
 - **Serverprotokolle der Ranglistenanfragen**, einschließlich IP-Adresse — bis zu 30 Tage.
 - **Absturzberichte (Crashlytics)** — werden von Google 90 Tage gespeichert.
 - **Analysedaten** — werden gemäß den Aufbewahrungseinstellungen von Google für Firebase Analytics gespeichert.

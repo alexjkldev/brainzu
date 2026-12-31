@@ -82,7 +82,7 @@ Alguns dos serviços acima tratam dados fora do Espaço Econômico Europeu, em e
 ## Prazos de retenção
 
 - **Resultados semanais** — mantidos por 30 dias após o fim da semana e depois excluídos automaticamente, geralmente em até um dia.
-- **Perfil de jogador**, incluindo as medalhas, — mantido até que você o exclua ou até completar 12 meses sem atividade; depois disso, é excluído automaticamente.
+- **Perfil de jogador** (incluindo as medalhas) — mantido até que você o exclua ou até completar 12 meses sem atividade; depois disso, é excluído automaticamente.
 - **Registros do servidor das solicitações à classificação**, incluindo o endereço IP — até 30 dias.
 - **Relatórios de falhas (Crashlytics)** — mantidos pelo Google por 90 dias.
 - **Dados de análise** — mantidos de acordo com as configurações de retenção do Google para o Firebase Analytics.

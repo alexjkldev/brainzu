@@ -23,6 +23,7 @@ El perfil de jugador se crea solo cuando abres la clasificación semanal y confi
 - Tu nombre en la clasificación, elegido entre palabras predefinidas (un adjetivo y un animal)
 - Los resultados de tus partidas: puntos, dificultad, duración, victoria o derrota, y si los puntos se duplicaron por ver un anuncio
 - Tu experiencia, tu nivel y tus puntos de la semana, calculados a partir de esos resultados
+- Tus medallas por los puestos 1 a 3 en la clasificación semanal: la semana y el puesto
 
 Los demás jugadores solo ven tu nombre en la clasificación, tu nivel y tus puntos de la semana. También usamos los resultados para detectar trampas. No vendemos estos datos ni los usamos con fines publicitarios.
 
@@ -81,7 +82,7 @@ Algunos de los servicios anteriores tratan datos fuera del Espacio Económico Eu
 ## Plazos de conservación
 
 - **Resultados semanales** — se conservan 30 días después del final de la semana y luego se eliminan automáticamente, normalmente en el plazo de un día.
-- **Perfil de jugador** — se conserva hasta que lo elimines o hasta que pasen 12 meses sin actividad; después se elimina automáticamente.
+- **Perfil de jugador**, incluidas las medallas, — se conserva hasta que lo elimines o hasta que pasen 12 meses sin actividad; después se elimina automáticamente.
 - **Registros del servidor de las solicitudes a la clasificación**, incluida la dirección IP — hasta 30 días.
 - **Informes de fallos (Crashlytics)** — Google los conserva durante 90 días.
 - **Datos de analítica** — se conservan según la configuración de conservación de Google para Firebase Analytics.

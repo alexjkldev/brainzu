@@ -23,6 +23,7 @@ Profil gracza powstaje dopiero wtedy, gdy otworzysz ranking tygodnia i potwierdz
 - Twoją nazwę w rankingu, wybraną z gotowych słów (przymiotnik i zwierzę)
 - Wyniki Twoich gier: punkty, poziom trudności, czas trwania, wygraną lub przegraną oraz podwojenie punktów za obejrzenie reklamy
 - Twoje doświadczenie, poziom i punkty tygodnia, obliczone na podstawie tych wyników
+- Twoje medale za miejsca 1–3 w rankingu tygodniowym: tydzień i miejsce
 
 Inni gracze widzą tylko Twoją nazwę w rankingu, poziom i punkty tygodnia. Na podstawie wyników wykrywamy też oszustwa. Nie sprzedajemy tych danych i nie używamy ich do celów reklamowych.
 
@@ -81,7 +82,7 @@ Niektóre z powyższych usług przetwarzają dane poza Europejskim Obszarem Gosp
 ## Okres przechowywania
 
 - **Wyniki tygodnia** — przechowywane przez 30 dni po zakończeniu tygodnia, a następnie usuwane automatycznie, zwykle w ciągu doby.
-- **Profil gracza** — przechowywany do czasu jego usunięcia przez Ciebie lub do upływu 12 miesięcy bez aktywności, po czym jest usuwany automatycznie.
+- **Profil gracza**, w tym medale, — przechowywany do czasu jego usunięcia przez Ciebie lub do upływu 12 miesięcy bez aktywności, po czym jest usuwany automatycznie.
 - **Dzienniki serwera z zapytaniami do rankingu**, w tym adres IP — do 30 dni.
 - **Raporty o awariach (Crashlytics)** — przechowywane przez Google przez 90 dni.
 - **Dane analityczne** — przechowywane zgodnie z ustawieniami przechowywania Google dla Firebase Analytics.

@@ -23,6 +23,7 @@ Un profil de joueur n'est créé que lorsque vous ouvrez le classement de la sem
 - Votre nom dans le classement, choisi parmi des mots prédéfinis (un adjectif et un animal)
 - Les résultats de vos parties : points, difficulté, durée, victoire ou défaite, et le doublement éventuel des points après le visionnage d'une publicité
 - Votre expérience, votre niveau et vos points de la semaine, calculés à partir de ces résultats
+- Vos médailles pour les places 1 à 3 du classement hebdomadaire : la semaine et la place
 
 Les autres joueurs ne voient que votre nom dans le classement, votre niveau et vos points de la semaine. Nous utilisons aussi les résultats pour détecter la triche. Nous ne vendons pas ces données et ne les utilisons pas à des fins publicitaires.
 
@@ -81,7 +82,7 @@ Certains des services ci-dessus traitent des données en dehors de l'Espace éco
 ## Durées de conservation
 
 - **Résultats de la semaine** — conservés 30 jours après la fin de la semaine, puis supprimés automatiquement, généralement en une journée.
-- **Profil de joueur** — conservé jusqu'à ce que vous le supprimiez ou jusqu'à 12 mois sans activité, après quoi il est supprimé automatiquement.
+- **Profil de joueur**, y compris les médailles, — conservé jusqu'à ce que vous le supprimiez ou jusqu'à 12 mois sans activité, après quoi il est supprimé automatiquement.
 - **Journaux du serveur pour les requêtes du classement**, y compris l'adresse IP — jusqu'à 30 jours.
 - **Rapports de plantage (Crashlytics)** — conservés par Google pendant 90 jours.
 - **Données d'analyse** — conservées selon les paramètres de conservation de Google pour Firebase Analytics.

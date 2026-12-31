@@ -23,6 +23,7 @@ O perfil de jogador só é criado quando você abre a classificação semanal e 
 - Seu nome na classificação, escolhido entre palavras predefinidas (um adjetivo e um animal)
 - Os resultados dos seus jogos: pontos, dificuldade, duração, vitória ou derrota e se os pontos foram dobrados por assistir a um anúncio
 - Sua experiência, seu nível e seus pontos da semana, calculados a partir desses resultados
+- Suas medalhas pelos lugares 1 a 3 na classificação semanal: a semana e o lugar
 
 Os outros jogadores veem apenas seu nome na classificação, seu nível e seus pontos da semana. Também usamos os resultados para detectar trapaças. Não vendemos esses dados nem os usamos para publicidade.
 
@@ -81,7 +82,7 @@ Alguns dos serviços acima tratam dados fora do Espaço Econômico Europeu, em e
 ## Prazos de retenção
 
 - **Resultados semanais** — mantidos por 30 dias após o fim da semana e depois excluídos automaticamente, geralmente em até um dia.
-- **Perfil de jogador** — mantido até que você o exclua ou até completar 12 meses sem atividade; depois disso, é excluído automaticamente.
+- **Perfil de jogador**, incluindo as medalhas, — mantido até que você o exclua ou até completar 12 meses sem atividade; depois disso, é excluído automaticamente.
 - **Registros do servidor das solicitações à classificação**, incluindo o endereço IP — até 30 dias.
 - **Relatórios de falhas (Crashlytics)** — mantidos pelo Google por 90 dias.
 - **Dados de análise** — mantidos de acordo com as configurações de retenção do Google para o Firebase Analytics.

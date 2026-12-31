@@ -23,6 +23,7 @@ Oyuncu profili yalnızca haftalık sıralamayı açıp bir ad onayladığınızd
 - Hazır kelimelerden (bir sıfat ve bir hayvan) seçtiğiniz sıralama adı
 - Oyunlarınızın sonuçları: puan, zorluk, süre, galibiyet veya mağlubiyet ve puanların reklam izlenerek ikiye katlanıp katlanmadığı
 - Bu sonuçlardan hesaplanan deneyiminiz, seviyeniz ve haftalık puanınız
+- Haftalık sıralamadaki 1–3. sıralar için madalyalarınız: hafta ve sıra
 
 Diğer oyuncular yalnızca sıralamadaki adınızı, seviyenizi ve haftalık puanınızı görür. Sonuçları hileleri tespit etmek için de kullanırız. Bu verileri satmayız ve reklam için kullanmayız.
 
@@ -81,7 +82,7 @@ Yukarıdaki hizmetlerin bazıları verileri Avrupa Ekonomik Alanı dışında, �
 ## Saklama Süreleri
 
 - **Haftalık sonuçlar** — hafta bittikten sonra 30 gün saklanır, ardından genellikle bir gün içinde otomatik olarak silinir.
-- **Oyuncu profili** — siz silene kadar veya 12 ay boyunca etkinlik olmayana kadar saklanır, ardından otomatik olarak silinir.
+- **Oyuncu profili** (madalyalar dahil) — siz silene kadar veya 12 ay boyunca etkinlik olmayana kadar saklanır, ardından otomatik olarak silinir.
 - **Sıralama isteklerinin sunucu günlükleri**, IP adresi dahil — en fazla 30 gün.
 - **Çökme raporları (Crashlytics)** — Google tarafından 90 gün saklanır.
 - **Analiz verileri** — Google'ın Firebase Analytics saklama ayarlarına göre saklanır.

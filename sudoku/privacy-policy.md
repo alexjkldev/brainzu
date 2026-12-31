@@ -23,6 +23,7 @@ A player profile is created only when you open the weekly leaderboard and confir
 - Your leaderboard name, chosen from ready-made words (an adjective and an animal)
 - The results of your games: points, difficulty, duration, win or loss, and whether the points were doubled for watching an ad
 - Your experience, level and points for the week, calculated from these results
+- Your medals for places 1–3 in the weekly leaderboard: the week and the place
 
 Other players see only your leaderboard name, level and points for the week. We also use the results to detect cheating. We do not sell this data or use it for advertising.
 
@@ -81,7 +82,7 @@ Some of the services above process data outside the European Economic Area, in p
 ## Retention
 
 - **Weekly results** — kept for 30 days after the end of the week, then deleted automatically, usually within a day.
-- **Player profile** — kept until you delete it, or until 12 months without activity, after which it is deleted automatically.
+- **Player profile**, including medals, — kept until you delete it, or until 12 months without activity, after which it is deleted automatically.
 - **Server logs of leaderboard requests**, including the IP address — up to 30 days.
 - **Crash reports (Crashlytics)** — retained by Google for 90 days.
 - **Analytics data** — retained according to Google's retention settings for Firebase Analytics.

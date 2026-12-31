@@ -23,6 +23,7 @@ Ein Spielerprofil wird erst erstellt, wenn Sie die Wochenrangliste öffnen und e
 - Ihren Namen in der Rangliste, ausgewählt aus vorgegebenen Wörtern (ein Adjektiv und ein Tier)
 - Die Ergebnisse Ihrer Spiele: Punkte, Schwierigkeit, Dauer, Sieg oder Niederlage und ob die Punkte für das Ansehen einer Werbung verdoppelt wurden
 - Ihre Erfahrung, Ihr Level und Ihre Wochenpunkte, berechnet aus diesen Ergebnissen
+- Ihre Medaillen für die Plätze 1–3 in der Wochenrangliste: Woche und Platz
 
 Andere Spieler sehen nur Ihren Namen in der Rangliste, Ihr Level und Ihre Wochenpunkte. Anhand der Ergebnisse erkennen wir auch Manipulationen. Wir verkaufen diese Daten nicht und verwenden sie nicht für Werbung.
 
@@ -81,7 +82,7 @@ Einige der oben genannten Dienste verarbeiten Daten außerhalb des Europäischen
 ## Speicherdauer
 
 - **Wochenergebnisse** — werden 30 Tage nach Ende der Woche aufbewahrt und dann automatisch gelöscht, in der Regel innerhalb eines Tages.
-- **Spielerprofil** — wird aufbewahrt, bis Sie es löschen oder bis 12 Monate ohne Aktivität vergangen sind; danach wird es automatisch gelöscht.
+- **Spielerprofil**, einschließlich der Medaillen, — wird aufbewahrt, bis Sie es löschen oder bis 12 Monate ohne Aktivität vergangen sind; danach wird es automatisch gelöscht.
 - **Serverprotokolle der Ranglistenanfragen**, einschließlich IP-Adresse — bis zu 30 Tage.
 - **Absturzberichte (Crashlytics)** — werden von Google 90 Tage gespeichert.
 - **Analysedaten** — werden gemäß den Aufbewahrungseinstellungen von Google für Firebase Analytics gespeichert.

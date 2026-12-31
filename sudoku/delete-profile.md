@@ -18,7 +18,7 @@ If you have already uninstalled the app and don't know your player ID, write to 
 
 ## What gets deleted
 
-- Your player profile: player ID, leaderboard name, experience, level and recent game results
+- Your player profile: player ID, leaderboard name, experience, level, medals and recent game results
 - Your results in the weekly leaderboards
 - Your anonymous Firebase Authentication account
 

@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 22, 2026*
+*Last updated: December 31, 2026*
 
 This Privacy Policy explains how personal data is processed when you use the Brainzu Sudoku mobile app ("the App").
 
@@ -13,7 +13,20 @@ Email: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Data Stored on Your Device
 
-The App does not require an account. Your game in progress, your statistics and daily game progress, and your settings (such as the language and theme) are stored only on your device and are never sent to us. Crash reports and game events (for example, that a game was started or won) are sent to Firebase, see below.
+The App does not require registration. Your game in progress, your statistics and daily game progress, and your settings (such as the language and theme) are stored on your device. They are not sent to us unless you create a player profile for the weekly leaderboard, see below. Crash reports and game events (for example, that a game was started or won) are sent to Firebase, see below.
+
+## Player Profile and Weekly Leaderboard (Optional)
+
+A player profile is created only when you open the weekly leaderboard and confirm a name. It is shared by the Brainzu games. We then process:
+
+- A random player ID, assigned automatically. We do not ask for your email address, phone number or real name
+- Your leaderboard name, chosen from ready-made words (an adjective and an animal)
+- The results of your games: points, difficulty, duration, win or loss, and whether the points were doubled for watching an ad
+- Your experience, level and points for the week, calculated from these results
+
+Other players see only your leaderboard name, level and points for the week. We also use the results to detect cheating. We do not sell this data or use it for advertising.
+
+The profile and results are stored in Firebase Firestore (Google Cloud, Belgium). The anonymous sign-in is handled by Firebase Authentication in the United States. Google processes this data on our behalf and also receives your IP address and device information.
 
 ## Data Processed by Third-Party Services
 
@@ -31,6 +44,8 @@ The App uses the following services, which process data such as device identifie
 - **Firebase (Google)**:
   - *Crashlytics* — crash and error reports: stack traces, OS version, device model, installation identifier.
   - *Analytics* — app usage events linked to an app instance identifier.
+  - *Authentication* — anonymous sign-in, if you create a player profile: player ID, IP address and device information.
+  - *Firestore* and *Cloud Functions* — store the player profile and calculate the weekly leaderboard.
 
   [Google Privacy Policy](https://policies.google.com/privacy)
 
@@ -44,6 +59,8 @@ Ad networks act as independent controllers for the data they collect, or, where 
 |---|---|
 | Personalised ads | Your consent (Art. 6(1)(a)) |
 | Non-personalised ads and ad measurement | Your consent or our legitimate interest in funding the free version of the App (Art. 6(1)(a) or (f)), as shown in the consent form |
+| Player profile and weekly leaderboard | Performance of a contract with you (Art. 6(1)(b)) |
+| Protecting the leaderboard against cheating | Our legitimate interest in a fair leaderboard (Art. 6(1)(f)) |
 | Crash reporting | Our legitimate interest in keeping the App stable and working correctly (Art. 6(1)(f)) |
 | Usage analytics | Our legitimate interest in understanding and improving the App (Art. 6(1)(f)) |
 | Telling you about updates | Our legitimate interest in keeping the App up to date (Art. 6(1)(f)) |
@@ -63,10 +80,23 @@ Some of the services above process data outside the European Economic Area, in p
 
 ## Retention
 
+- **Weekly results** — kept for 30 days after the end of the week, then deleted automatically, usually within a day.
+- **Player profile** — kept until you delete it, or until 12 months without activity, after which it is deleted automatically.
+- **Server logs of leaderboard requests**, including the IP address — up to 30 days.
 - **Crash reports (Crashlytics)** — retained by Google for 90 days.
 - **Analytics data** — retained according to Google's retention settings for Firebase Analytics.
 - **Data collected by ad networks** — retained according to their own privacy policies.
 - **Your messages to us** — kept as long as needed to handle your request, then deleted.
+
+## Deleting Your Player Profile
+
+You can delete your player profile at any time:
+
+- **In the App:** Settings → About → Delete profile
+- **On the web:** [alexjkl.fi/brainzu/sudoku/delete-profile](https://alexjkl.fi/brainzu/sudoku/delete-profile)
+- **By email:** write to [support@alexjkl.fi](mailto:support@alexjkl.fi) and include your player ID, shown next to the delete button
+
+Your profile and weekly results are deleted immediately. Google removes the anonymous sign-in record from its systems within 180 days. The level and statistics on your device remain. If you uninstall the App without deleting the profile, it is deleted after 12 months without activity.
 
 ## Your Rights
 

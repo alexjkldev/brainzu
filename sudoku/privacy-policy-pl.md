@@ -1,6 +1,6 @@
 # Polityka prywatności
 
-*Ostatnia aktualizacja: 22 grudnia 2026*
+*Ostatnia aktualizacja: 31 grudnia 2026*
 
 Niniejsza Polityka prywatności wyjaśnia, w jaki sposób przetwarzane są dane osobowe podczas korzystania z aplikacji mobilnej Brainzu Sudoku („Aplikacja").
 
@@ -13,7 +13,20 @@ E-mail: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Dane przechowywane na Twoim urządzeniu
 
-Aplikacja nie wymaga konta. Bieżąca gra, Twoje statystyki i postępy w grze dnia, a także ustawienia (na przykład język i motyw) są przechowywane wyłącznie na Twoim urządzeniu i nigdy nie są do nas wysyłane. Raporty o awariach i zdarzenia z gry (na przykład rozpoczęcie lub wygranie gry) są wysyłane do Firebase, zob. poniżej.
+Aplikacja nie wymaga rejestracji. Bieżąca gra, Twoje statystyki i postępy w grze dnia, a także ustawienia (na przykład język i motyw) są przechowywane na Twoim urządzeniu. Nie są do nas wysyłane, chyba że utworzysz profil gracza na potrzeby rankingu tygodnia, zob. poniżej. Raporty o awariach i zdarzenia z gry (na przykład rozpoczęcie lub wygranie gry) są wysyłane do Firebase, zob. poniżej.
+
+## Profil gracza i ranking tygodnia (opcjonalnie)
+
+Profil gracza powstaje dopiero wtedy, gdy otworzysz ranking tygodnia i potwierdzisz nazwę. Jest wspólny dla gier Brainzu. Od tego momentu przetwarzamy:
+
+- Losowy identyfikator gracza, nadawany automatycznie. Nie prosimy o adres e-mail, numer telefonu ani prawdziwe imię i nazwisko
+- Twoją nazwę w rankingu, wybraną z gotowych słów (przymiotnik i zwierzę)
+- Wyniki Twoich gier: punkty, poziom trudności, czas trwania, wygraną lub przegraną oraz podwojenie punktów za obejrzenie reklamy
+- Twoje doświadczenie, poziom i punkty tygodnia, obliczone na podstawie tych wyników
+
+Inni gracze widzą tylko Twoją nazwę w rankingu, poziom i punkty tygodnia. Na podstawie wyników wykrywamy też oszustwa. Nie sprzedajemy tych danych i nie używamy ich do celów reklamowych.
+
+Profil i wyniki są przechowywane w Firebase Firestore (Google Cloud, Belgia). Anonimowe logowanie obsługuje Firebase Authentication w Stanach Zjednoczonych. Google przetwarza te dane w naszym imieniu i otrzymuje także Twój adres IP oraz informacje o urządzeniu.
 
 ## Dane przetwarzane przez usługi zewnętrzne
 
@@ -31,6 +44,8 @@ Aplikacja korzysta z następujących usług, które przetwarzają dane takie jak
 - **Firebase (Google)**:
   - *Crashlytics* — raporty o awariach i błędach: ślady stosu, wersja systemu, model urządzenia, identyfikator instalacji.
   - *Analytics* — zdarzenia korzystania z aplikacji powiązane z identyfikatorem instancji aplikacji.
+  - *Authentication* — anonimowe logowanie, jeśli utworzysz profil gracza: identyfikator gracza, adres IP i informacje o urządzeniu.
+  - *Firestore* i *Cloud Functions* — przechowują profil gracza i obliczają ranking tygodnia.
 
   [Polityka prywatności Google](https://policies.google.com/privacy)
 
@@ -44,6 +59,8 @@ Sieci reklamowe działają jako niezależni administratorzy zbieranych przez sie
 |---|---|
 | Reklamy spersonalizowane | Twoja zgoda (art. 6 ust. 1 lit. a) |
 | Reklamy niespersonalizowane i pomiar reklam | Twoja zgoda lub nasz prawnie uzasadniony interes w finansowaniu bezpłatnej wersji Aplikacji (art. 6 ust. 1 lit. a lub f), zgodnie z formularzem zgody |
+| Profil gracza i ranking tygodnia | Wykonanie umowy z Tobą (art. 6 ust. 1 lit. b) |
+| Ochrona rankingu przed oszustwami | Nasz prawnie uzasadniony interes w uczciwym rankingu (art. 6 ust. 1 lit. f) |
 | Raportowanie awarii | Nasz prawnie uzasadniony interes w stabilnym i prawidłowym działaniu Aplikacji (art. 6 ust. 1 lit. f) |
 | Analityka korzystania | Nasz prawnie uzasadniony interes w zrozumieniu i ulepszaniu Aplikacji (art. 6 ust. 1 lit. f) |
 | Informowanie o aktualizacjach | Nasz prawnie uzasadniony interes w utrzymywaniu Aplikacji w aktualnej wersji (art. 6 ust. 1 lit. f) |
@@ -63,10 +80,23 @@ Niektóre z powyższych usług przetwarzają dane poza Europejskim Obszarem Gosp
 
 ## Okres przechowywania
 
+- **Wyniki tygodnia** — przechowywane przez 30 dni po zakończeniu tygodnia, a następnie usuwane automatycznie, zwykle w ciągu doby.
+- **Profil gracza** — przechowywany do czasu jego usunięcia przez Ciebie lub do upływu 12 miesięcy bez aktywności, po czym jest usuwany automatycznie.
+- **Dzienniki serwera z zapytaniami do rankingu**, w tym adres IP — do 30 dni.
 - **Raporty o awariach (Crashlytics)** — przechowywane przez Google przez 90 dni.
 - **Dane analityczne** — przechowywane zgodnie z ustawieniami przechowywania Google dla Firebase Analytics.
 - **Dane zbierane przez sieci reklamowe** — przechowywane zgodnie z ich własnymi politykami prywatności.
 - **Twoje wiadomości do nas** — przechowywane tak długo, jak jest to potrzebne do obsługi Twojego zapytania, a następnie usuwane.
+
+## Usuwanie profilu gracza
+
+Możesz usunąć swój profil gracza w dowolnym momencie:
+
+- **W Aplikacji:** Ustawienia → O aplikacji → Usuń profil
+- **Przez stronę internetową:** [alexjkl.fi/brainzu/sudoku/delete-profile](https://alexjkl.fi/brainzu/sudoku/delete-profile)
+- **E-mailem:** napisz na adres [support@alexjkl.fi](mailto:support@alexjkl.fi) i podaj swój identyfikator gracza, widoczny obok przycisku usuwania
+
+Profil i wyniki tygodnia są usuwane natychmiast. Zapis anonimowego logowania Google usuwa ze swoich systemów w ciągu 180 dni. Poziom i statystyki na Twoim urządzeniu pozostają. Jeśli odinstalujesz Aplikację bez usunięcia profilu, zostanie on usunięty po 12 miesiącach bez aktywności.
 
 ## Twoje prawa
 

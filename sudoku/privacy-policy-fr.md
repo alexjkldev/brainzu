@@ -1,6 +1,6 @@
 # Politique de confidentialité
 
-*Dernière mise à jour : 22 décembre 2026*
+*Dernière mise à jour : 31 décembre 2026*
 
 La présente Politique de confidentialité explique comment les données personnelles sont traitées lorsque vous utilisez l'application mobile Brainzu Sudoku (« l'Application »).
 
@@ -13,7 +13,20 @@ E-mail : [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Données stockées sur votre appareil
 
-L'Application ne nécessite pas de compte. Votre partie en cours, vos statistiques et votre progression dans la partie du jour, ainsi que vos réglages (comme la langue et le thème), sont stockés uniquement sur votre appareil et ne nous sont jamais envoyés. Les rapports de plantage et des événements de jeu (par exemple, qu'une partie a été commencée ou gagnée) sont envoyés à Firebase, voir ci-dessous.
+L'Application ne nécessite pas d'inscription. Votre partie en cours, vos statistiques et votre progression dans la partie du jour, ainsi que vos réglages (comme la langue et le thème), sont stockés sur votre appareil. Ils ne nous sont pas envoyés, sauf si vous créez un profil de joueur pour le classement de la semaine, voir ci-dessous. Les rapports de plantage et des événements de jeu (par exemple, qu'une partie a été commencée ou gagnée) sont envoyés à Firebase, voir ci-dessous.
+
+## Profil de joueur et classement de la semaine (facultatif)
+
+Un profil de joueur n'est créé que lorsque vous ouvrez le classement de la semaine et confirmez un nom. Il est commun aux jeux Brainzu. Nous traitons alors :
+
+- Un identifiant de joueur aléatoire, attribué automatiquement. Nous ne demandons ni adresse e-mail, ni numéro de téléphone, ni nom réel
+- Votre nom dans le classement, choisi parmi des mots prédéfinis (un adjectif et un animal)
+- Les résultats de vos parties : points, difficulté, durée, victoire ou défaite, et le doublement éventuel des points après le visionnage d'une publicité
+- Votre expérience, votre niveau et vos points de la semaine, calculés à partir de ces résultats
+
+Les autres joueurs ne voient que votre nom dans le classement, votre niveau et vos points de la semaine. Nous utilisons aussi les résultats pour détecter la triche. Nous ne vendons pas ces données et ne les utilisons pas à des fins publicitaires.
+
+Le profil et les résultats sont stockés dans Firebase Firestore (Google Cloud, Belgique). La connexion anonyme est assurée par Firebase Authentication aux États-Unis. Google traite ces données pour notre compte et reçoit également votre adresse IP et des informations sur l'appareil.
 
 ## Données traitées par des services tiers
 
@@ -31,6 +44,8 @@ L'Application utilise les services suivants, qui traitent des données telles qu
 - **Firebase (Google)** :
   - *Crashlytics* — rapports de plantage et d'erreur : traces de pile, version du système, modèle de l'appareil, identifiant d'installation.
   - *Analytics* — événements d'utilisation de l'application, liés à un identifiant d'instance de l'application.
+  - *Authentication* — connexion anonyme, si vous créez un profil de joueur : identifiant de joueur, adresse IP et informations sur l'appareil.
+  - *Firestore* et *Cloud Functions* — stockent le profil de joueur et calculent le classement de la semaine.
 
   [Politique de confidentialité de Google](https://policies.google.com/privacy)
 
@@ -44,6 +59,8 @@ Les réseaux publicitaires agissent en tant que responsables du traitement indé
 |---|---|
 | Annonces personnalisées | Votre consentement (art. 6, par. 1, point a) |
 | Annonces non personnalisées et mesure publicitaire | Votre consentement ou notre intérêt légitime à financer la version gratuite de l'Application (art. 6, par. 1, point a ou f), tel qu'indiqué dans le formulaire de consentement |
+| Profil de joueur et classement de la semaine | Exécution d'un contrat avec vous (art. 6, par. 1, point b) |
+| Protection du classement contre la triche | Notre intérêt légitime à maintenir un classement équitable (art. 6, par. 1, point f) |
 | Rapports de plantage | Notre intérêt légitime à assurer la stabilité et le bon fonctionnement de l'Application (art. 6, par. 1, point f) |
 | Statistiques d'utilisation | Notre intérêt légitime à comprendre et améliorer l'Application (art. 6, par. 1, point f) |
 | Vous signaler les mises à jour | Notre intérêt légitime à maintenir l'Application à jour (art. 6, par. 1, point f) |
@@ -63,10 +80,23 @@ Certains des services ci-dessus traitent des données en dehors de l'Espace éco
 
 ## Durées de conservation
 
+- **Résultats de la semaine** — conservés 30 jours après la fin de la semaine, puis supprimés automatiquement, généralement en une journée.
+- **Profil de joueur** — conservé jusqu'à ce que vous le supprimiez ou jusqu'à 12 mois sans activité, après quoi il est supprimé automatiquement.
+- **Journaux du serveur pour les requêtes du classement**, y compris l'adresse IP — jusqu'à 30 jours.
 - **Rapports de plantage (Crashlytics)** — conservés par Google pendant 90 jours.
 - **Données d'analyse** — conservées selon les paramètres de conservation de Google pour Firebase Analytics.
 - **Données collectées par les réseaux publicitaires** — conservées conformément à leurs propres politiques de confidentialité.
 - **Vos messages** — conservés le temps nécessaire au traitement de votre demande, puis supprimés.
+
+## Suppression de votre profil de joueur
+
+Vous pouvez supprimer votre profil de joueur à tout moment :
+
+- **Dans l'Application :** Réglages → À propos → Supprimer le profil
+- **Sur le web :** [alexjkl.fi/brainzu/sudoku/delete-profile](https://alexjkl.fi/brainzu/sudoku/delete-profile)
+- **Par e-mail :** écrivez à [support@alexjkl.fi](mailto:support@alexjkl.fi) en indiquant votre identifiant de joueur, affiché à côté du bouton de suppression
+
+Votre profil et vos résultats de la semaine sont supprimés immédiatement. Google efface l'enregistrement de connexion anonyme de ses systèmes dans un délai de 180 jours. Le niveau et les statistiques sur votre appareil sont conservés. Si vous désinstallez l'Application sans supprimer le profil, il est supprimé après 12 mois sans activité.
 
 ## Vos droits
 

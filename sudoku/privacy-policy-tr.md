@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-*Son güncelleme: 22 Aralık 2026*
+*Son güncelleme: 31 Aralık 2026*
 
 Bu Gizlilik Politikası, Brainzu Sudoku mobil uygulamasını ("Uygulama") kullandığınızda kişisel verilerin nasıl işlendiğini açıklar.
 
@@ -13,7 +13,20 @@ E-posta: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Cihazınızda Saklanan Veriler
 
-Uygulama hesap gerektirmez. Devam eden oyununuz, istatistikleriniz ve günlük oyundaki ilerlemeniz ile ayarlarınız (dil ve tema gibi) yalnızca cihazınızda saklanır ve bize asla gönderilmez. Çökme raporları ve oyun olayları (örneğin bir oyunun başlatıldığı veya kazanıldığı) Firebase'e gönderilir, aşağıya bakın.
+Uygulama kayıt gerektirmez. Devam eden oyununuz, istatistikleriniz ve günlük oyundaki ilerlemeniz ile ayarlarınız (dil ve tema gibi) cihazınızda saklanır. Haftalık sıralama için bir oyuncu profili oluşturmadığınız sürece bize gönderilmez, aşağıya bakın. Çökme raporları ve oyun olayları (örneğin bir oyunun başlatıldığı veya kazanıldığı) Firebase'e gönderilir, aşağıya bakın.
+
+## Oyuncu profili ve haftalık sıralama (isteğe bağlı)
+
+Oyuncu profili yalnızca haftalık sıralamayı açıp bir ad onayladığınızda oluşturulur. Profil, Brainzu oyunları için ortaktır. Bundan sonra şunları işleriz:
+
+- Otomatik olarak atanan rastgele bir oyuncu kimliği. E-posta adresinizi, telefon numaranızı veya gerçek adınızı istemeyiz
+- Hazır kelimelerden (bir sıfat ve bir hayvan) seçtiğiniz sıralama adı
+- Oyunlarınızın sonuçları: puan, zorluk, süre, galibiyet veya mağlubiyet ve puanların reklam izlenerek ikiye katlanıp katlanmadığı
+- Bu sonuçlardan hesaplanan deneyiminiz, seviyeniz ve haftalık puanınız
+
+Diğer oyuncular yalnızca sıralamadaki adınızı, seviyenizi ve haftalık puanınızı görür. Sonuçları hileleri tespit etmek için de kullanırız. Bu verileri satmayız ve reklam için kullanmayız.
+
+Profil ve sonuçlar Firebase Firestore'da (Google Cloud, Belçika) saklanır. Anonim oturum açma işlemi Amerika Birleşik Devletleri'ndeki Firebase Authentication tarafından sağlanır. Google bu verileri bizim adımıza işler; ayrıca IP adresinizi ve cihaz bilgilerinizi alır.
 
 ## Üçüncü Taraf Hizmetlerin İşlediği Veriler
 
@@ -31,6 +44,8 @@ Uygulama, cihaz tanımlayıcıları (reklam kimliği, kurulum kimliği), IP adre
 - **Firebase (Google)**:
   - *Crashlytics* — çökme ve hata raporları: yığın izleri, işletim sistemi sürümü, cihaz modeli, kurulum kimliği.
   - *Analytics* — bir uygulama örneği kimliğine bağlı uygulama kullanım olayları.
+  - *Authentication* — oyuncu profili oluşturursanız anonim oturum açma: oyuncu kimliği, IP adresi ve cihaz bilgileri.
+  - *Firestore* ve *Cloud Functions* — oyuncu profilini saklar ve haftalık sıralamayı hesaplar.
 
   [Google Gizlilik Politikası](https://policies.google.com/privacy)
 
@@ -44,6 +59,8 @@ Reklam ağları topladıkları veriler için bağımsız veri sorumlusu olarak v
 |---|---|
 | Kişiselleştirilmiş reklamlar | Rızanız (md. 6(1)(a)) |
 | Kişiselleştirilmemiş reklamlar ve reklam ölçümü | Rızanız veya Uygulamanın ücretsiz sürümünü finanse etmeye yönelik meşru menfaatimiz (md. 6(1)(a) veya (f)), onay formunda belirtildiği şekilde |
+| Oyuncu profili ve haftalık sıralama | Sizinle yapılan sözleşmenin ifası (md. 6(1)(b)) |
+| Sıralamanın hileye karşı korunması | Adil bir sıralama sağlamaya yönelik meşru menfaatimiz (md. 6(1)(f)) |
 | Çökme raporlama | Uygulamanın kararlı ve doğru çalışmasına yönelik meşru menfaatimiz (md. 6(1)(f)) |
 | Kullanım analizi | Uygulamayı anlamaya ve geliştirmeye yönelik meşru menfaatimiz (md. 6(1)(f)) |
 | Güncellemelerden haberdar etme | Uygulamayı güncel tutmaya yönelik meşru menfaatimiz (md. 6(1)(f)) |
@@ -63,10 +80,23 @@ Yukarıdaki hizmetlerin bazıları verileri Avrupa Ekonomik Alanı dışında, �
 
 ## Saklama Süreleri
 
+- **Haftalık sonuçlar** — hafta bittikten sonra 30 gün saklanır, ardından genellikle bir gün içinde otomatik olarak silinir.
+- **Oyuncu profili** — siz silene kadar veya 12 ay boyunca etkinlik olmayana kadar saklanır, ardından otomatik olarak silinir.
+- **Sıralama isteklerinin sunucu günlükleri**, IP adresi dahil — en fazla 30 gün.
 - **Çökme raporları (Crashlytics)** — Google tarafından 90 gün saklanır.
 - **Analiz verileri** — Google'ın Firebase Analytics saklama ayarlarına göre saklanır.
 - **Reklam ağları tarafından toplanan veriler** — kendi gizlilik politikalarına göre saklanır.
 - **Bize gönderdiğiniz mesajlar** — talebinizi ele almak için gerektiği sürece saklanır, ardından silinir.
+
+## Oyuncu profilinizi silme
+
+Oyuncu profilinizi istediğiniz zaman silebilirsiniz:
+
+- **Uygulamada:** Ayarlar → Hakkında → Profili sil
+- **Web üzerinden:** [alexjkl.fi/brainzu/sudoku/delete-profile](https://alexjkl.fi/brainzu/sudoku/delete-profile)
+- **E-posta ile:** [support@alexjkl.fi](mailto:support@alexjkl.fi) adresine yazın ve silme düğmesinin yanında gösterilen oyuncu kimliğinizi belirtin
+
+Profiliniz ve haftalık sonuçlarınız hemen silinir. Google, anonim oturum açma kaydını 180 gün içinde sistemlerinden kaldırır. Cihazınızdaki seviye ve istatistikler kalır. Uygulamayı profili silmeden kaldırırsanız profil, 12 ay boyunca etkinlik olmadığında silinir.
 
 ## Haklarınız
 

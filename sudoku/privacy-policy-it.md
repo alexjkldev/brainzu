@@ -1,6 +1,6 @@
 # Informativa sulla privacy
 
-*Ultimo aggiornamento: 22 dicembre 2026*
+*Ultimo aggiornamento: 31 dicembre 2026*
 
 La presente Informativa sulla privacy spiega come vengono trattati i dati personali quando utilizzi l'app mobile Brainzu Sudoku ("l'App").
 
@@ -13,7 +13,20 @@ E-mail: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Dati memorizzati sul tuo dispositivo
 
-L'App non richiede un account. La partita in corso, le tue statistiche e i progressi nella partita del giorno, oltre alle impostazioni (come la lingua e il tema), sono salvati solo sul tuo dispositivo e non ci vengono mai inviati. I report sugli arresti anomali e gli eventi di gioco (ad esempio, che una partita è stata iniziata o vinta) vengono inviati a Firebase, vedi sotto.
+L'App non richiede registrazione. La partita in corso, le tue statistiche e i progressi nella partita del giorno, oltre alle impostazioni (come la lingua e il tema), sono salvati sul tuo dispositivo. Non ci vengono inviati, a meno che tu non crei un profilo giocatore per la classifica settimanale, vedi sotto. I report sugli arresti anomali e gli eventi di gioco (ad esempio, che una partita è stata iniziata o vinta) vengono inviati a Firebase, vedi sotto.
+
+## Profilo giocatore e classifica settimanale (facoltativi)
+
+Il profilo giocatore viene creato solo quando apri la classifica settimanale e confermi un nome. È comune ai giochi Brainzu. Da quel momento trattiamo:
+
+- Un ID giocatore casuale, assegnato automaticamente. Non chiediamo indirizzo e-mail, numero di telefono o nome reale
+- Il tuo nome in classifica, scelto tra parole predefinite (un aggettivo e un animale)
+- I risultati delle tue partite: punti, difficoltà, durata, vittoria o sconfitta e l'eventuale raddoppio dei punti per la visione di un annuncio
+- La tua esperienza, il livello e i punti della settimana, calcolati da questi risultati
+
+Gli altri giocatori vedono solo il tuo nome in classifica, il livello e i punti della settimana. Usiamo i risultati anche per individuare le irregolarità. Non vendiamo questi dati e non li usiamo per la pubblicità.
+
+Il profilo e i risultati sono conservati in Firebase Firestore (Google Cloud, Belgio). L'accesso anonimo è gestito da Firebase Authentication negli Stati Uniti. Google tratta questi dati per nostro conto e riceve anche il tuo indirizzo IP e informazioni sul dispositivo.
 
 ## Dati trattati da servizi di terze parti
 
@@ -31,6 +44,8 @@ L'App utilizza i seguenti servizi, che trattano dati come identificatori del dis
 - **Firebase (Google)**:
   - *Crashlytics* — report di arresti anomali ed errori: stack trace, versione del sistema operativo, modello del dispositivo, ID di installazione.
   - *Analytics* — eventi di utilizzo dell'app collegati a un identificatore dell'istanza dell'app.
+  - *Authentication* — accesso anonimo, se crei un profilo giocatore: ID giocatore, indirizzo IP e informazioni sul dispositivo.
+  - *Firestore* e *Cloud Functions* — conservano il profilo giocatore e calcolano la classifica settimanale.
 
   [Informativa sulla privacy di Google](https://policies.google.com/privacy)
 
@@ -44,6 +59,8 @@ Le reti pubblicitarie agiscono come titolari autonomi dei dati che raccolgono op
 |---|---|
 | Annunci personalizzati | Il tuo consenso (art. 6, par. 1, lett. a) |
 | Annunci non personalizzati e misurazione pubblicitaria | Il tuo consenso o il nostro legittimo interesse a finanziare la versione gratuita dell'App (art. 6, par. 1, lett. a o f), come indicato nel modulo di consenso |
+| Profilo giocatore e classifica settimanale | Esecuzione di un contratto con te (art. 6, par. 1, lett. b) |
+| Protezione della classifica dalle irregolarità | Il nostro legittimo interesse a una classifica corretta (art. 6, par. 1, lett. f) |
 | Report sugli arresti anomali | Il nostro legittimo interesse a mantenere l'App stabile e funzionante (art. 6, par. 1, lett. f) |
 | Analisi dell'utilizzo | Il nostro legittimo interesse a comprendere e migliorare l'App (art. 6, par. 1, lett. f) |
 | Avvisarti degli aggiornamenti | Il nostro legittimo interesse a mantenere l'App aggiornata (art. 6, par. 1, lett. f) |
@@ -63,10 +80,23 @@ Alcuni dei servizi sopra elencati trattano dati al di fuori dello Spazio economi
 
 ## Conservazione
 
+- **Risultati settimanali** — conservati per 30 giorni dopo la fine della settimana, poi eliminati automaticamente, di solito entro un giorno.
+- **Profilo giocatore** — conservato finché non lo elimini o fino a 12 mesi senza attività, dopodiché viene eliminato automaticamente.
+- **Log del server delle richieste alla classifica**, incluso l'indirizzo IP — fino a 30 giorni.
 - **Report sugli arresti anomali (Crashlytics)** — conservati da Google per 90 giorni.
 - **Dati di analisi** — conservati secondo le impostazioni di conservazione di Google per Firebase Analytics.
 - **Dati raccolti dalle reti pubblicitarie** — conservati secondo le rispettive informative sulla privacy.
 - **I tuoi messaggi** — conservati per il tempo necessario a gestire la tua richiesta, poi eliminati.
+
+## Eliminazione del profilo giocatore
+
+Puoi eliminare il tuo profilo giocatore in qualsiasi momento:
+
+- **Nell'App:** Impostazioni → Informazioni → Elimina profilo
+- **Sul web:** [alexjkl.fi/brainzu/sudoku/delete-profile](https://alexjkl.fi/brainzu/sudoku/delete-profile)
+- **Via e-mail:** scrivi a [support@alexjkl.fi](mailto:support@alexjkl.fi) indicando il tuo ID giocatore, mostrato accanto al pulsante di eliminazione
+
+Il profilo e i risultati settimanali vengono eliminati subito. Google rimuove la registrazione dell'accesso anonimo dai propri sistemi entro 180 giorni. Il livello e le statistiche sul tuo dispositivo restano. Se disinstalli l'App senza eliminare il profilo, questo viene eliminato dopo 12 mesi senza attività.
 
 ## I tuoi diritti
 

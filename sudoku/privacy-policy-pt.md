@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-*Última atualização: 22 de dezembro de 2026*
+*Última atualização: 31 de dezembro de 2026*
 
 Esta Política de Privacidade explica como os dados pessoais são tratados quando você usa o aplicativo móvel Brainzu Sudoku ("o App").
 
@@ -13,7 +13,20 @@ E-mail: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Dados armazenados no seu dispositivo
 
-O App não exige conta. Seu jogo em andamento, suas estatísticas e seu progresso no jogo diário, assim como suas configurações (como idioma e tema), ficam armazenados apenas no seu dispositivo e nunca são enviados para nós. Relatórios de falhas e eventos de jogo (por exemplo, que um jogo foi iniciado ou vencido) são enviados ao Firebase, veja abaixo.
+O App não exige cadastro. Seu jogo em andamento, suas estatísticas e seu progresso no jogo diário, assim como suas configurações (como idioma e tema), ficam armazenados no seu dispositivo. Eles não são enviados para nós, a menos que você crie um perfil de jogador para a classificação semanal, veja abaixo. Relatórios de falhas e eventos de jogo (por exemplo, que um jogo foi iniciado ou vencido) são enviados ao Firebase, veja abaixo.
+
+## Perfil de jogador e classificação semanal (opcional)
+
+O perfil de jogador só é criado quando você abre a classificação semanal e confirma um nome. Ele é comum aos jogos Brainzu. A partir daí, tratamos:
+
+- Um ID de jogador aleatório, atribuído automaticamente. Não pedimos e-mail, número de telefone nem nome real
+- Seu nome na classificação, escolhido entre palavras predefinidas (um adjetivo e um animal)
+- Os resultados dos seus jogos: pontos, dificuldade, duração, vitória ou derrota e se os pontos foram dobrados por assistir a um anúncio
+- Sua experiência, seu nível e seus pontos da semana, calculados a partir desses resultados
+
+Os outros jogadores veem apenas seu nome na classificação, seu nível e seus pontos da semana. Também usamos os resultados para detectar trapaças. Não vendemos esses dados nem os usamos para publicidade.
+
+O perfil e os resultados ficam armazenados no Firebase Firestore (Google Cloud, Bélgica). O login anônimo é feito pelo Firebase Authentication nos Estados Unidos. O Google trata esses dados em nosso nome e também recebe seu endereço IP e informações do dispositivo.
 
 ## Dados tratados por serviços de terceiros
 
@@ -31,6 +44,8 @@ O App utiliza os seguintes serviços, que tratam dados como identificadores do d
 - **Firebase (Google)**:
   - *Crashlytics* — relatórios de falhas e erros: rastreamentos de pilha, versão do sistema operacional, modelo do dispositivo, ID de instalação.
   - *Analytics* — eventos de uso do app vinculados a um identificador da instância do app.
+  - *Authentication* — login anônimo, se você criar um perfil de jogador: ID de jogador, endereço IP e informações do dispositivo.
+  - *Firestore* e *Cloud Functions* — armazenam o perfil de jogador e calculam a classificação semanal.
 
   [Política de Privacidade do Google](https://policies.google.com/privacy)
 
@@ -44,6 +59,8 @@ As redes de anúncios atuam como controladoras independentes dos dados que colet
 |---|---|
 | Anúncios personalizados | Seu consentimento (art. 6(1)(a)) |
 | Anúncios não personalizados e medição de anúncios | Seu consentimento ou nosso interesse legítimo em financiar a versão gratuita do App (art. 6(1)(a) ou (f)), conforme indicado no formulário de consentimento |
+| Perfil de jogador e classificação semanal | Execução de um contrato com você (art. 6(1)(b)) |
+| Proteção da classificação contra trapaças | Nosso interesse legítimo em uma classificação justa (art. 6(1)(f)) |
 | Relatórios de falhas | Nosso interesse legítimo em manter o App estável e funcionando corretamente (art. 6(1)(f)) |
 | Análise de uso | Nosso interesse legítimo em entender e melhorar o App (art. 6(1)(f)) |
 | Avisar sobre atualizações | Nosso interesse legítimo em manter o App atualizado (art. 6(1)(f)) |
@@ -63,10 +80,23 @@ Alguns dos serviços acima tratam dados fora do Espaço Econômico Europeu, em e
 
 ## Prazos de retenção
 
+- **Resultados semanais** — mantidos por 30 dias após o fim da semana e depois excluídos automaticamente, geralmente em até um dia.
+- **Perfil de jogador** — mantido até que você o exclua ou até completar 12 meses sem atividade; depois disso, é excluído automaticamente.
+- **Registros do servidor das solicitações à classificação**, incluindo o endereço IP — até 30 dias.
 - **Relatórios de falhas (Crashlytics)** — mantidos pelo Google por 90 dias.
 - **Dados de análise** — mantidos de acordo com as configurações de retenção do Google para o Firebase Analytics.
 - **Dados coletados pelas redes de anúncios** — mantidos de acordo com as respectivas políticas de privacidade.
 - **Suas mensagens para nós** — mantidas pelo tempo necessário para atender à sua solicitação e depois excluídas.
+
+## Exclusão do perfil de jogador
+
+Você pode excluir seu perfil de jogador a qualquer momento:
+
+- **No App:** Configurações → Sobre → Excluir perfil
+- **Pela web:** [alexjkl.fi/brainzu/sudoku/delete-profile](https://alexjkl.fi/brainzu/sudoku/delete-profile)
+- **Por e-mail:** escreva para [support@alexjkl.fi](mailto:support@alexjkl.fi) e informe seu ID de jogador, exibido ao lado do botão de exclusão
+
+Seu perfil e seus resultados semanais são excluídos imediatamente. O Google remove o registro do login anônimo de seus sistemas em até 180 dias. O nível e as estatísticas no seu dispositivo permanecem. Se você desinstalar o App sem excluir o perfil, ele será excluído após 12 meses sem atividade.
 
 ## Seus direitos
 
